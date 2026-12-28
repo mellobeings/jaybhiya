@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b20">
+  <meta name="description" content="A little birthday surprise for Jay, made with love by Mello.">
+  <title>Happy Birthday, Jay! ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <nav class="topbar">
+    <a class="brand" href="#home"><span class="brand-star">✦</span> a little something for Jay</a>
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle ambient sound"><span id="soundIcon">♫</span><span id="soundLabel">Sound off</span></button>
+  </nav>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="eyebrow"><span class="pulse"></span> TODAY IS ALL ABOUT YOU</div>
+      <p class="small-intro">To my favourite gaming partner, chaos companion & brother</p>
+      <h1>Happy Birthday<span class="title-comma">,</span><br><em>Jay.</em></h1>
+      <p class="hero-copy">Another year, another level unlocked.<br>Here's to more adventures, laughs and memories.</p>
+      <a class="primary-btn" href="#celebrate">Open your surprise <span>↓</span></a>
+      <div class="hero-photo-wrap">
+        <div class="photo-glow"></div>
+        <img src="images/memory-06.jpg" alt="A birthday memory with friends" class="hero-photo">
+        <span class="photo-sticker sticker-left">✧ good times</span>
+        <span class="photo-sticker sticker-right">LEVEL UP! +1</span>
+      </div>
+      <div class="scroll-note">SCROLL TO UNLOCK THE MEMORIES <span>↓</span></div>
+    </section>
+
+    <section class="celebrate section" id="celebrate">
+      <div class="section-kicker">01 / MAKE A WISH</div>
+      <h2>One more candle.<br><em>One more wish.</em></h2>
+      <p class="section-copy">A birthday isn't complete without cake. Tap the candles to blow them out, then make a wish, Jay.</p>
+      <div class="cake-stage">
+        <div class="cake-sparkle s1">✦</div><div class="cake-sparkle s2">✧</div><div class="cake-sparkle s3">✦</div>
+        <div class="cake">
+          <div class="candles">
+            <button class="candle" aria-label="Blow out candle 1"><i></i></button>
+            <button class="candle" aria-label="Blow out candle 2"><i></i></button>
+            <button class="candle" aria-label="Blow out candle 3"><i></i></button>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-body"><div class="icing-drip"></div><div class="cake-message">JAY <span>✦</span></div></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="cake-hint" id="cakeHint">Tap each candle to make your wish ✨</p>
+        <button class="wish-btn" id="wishBtn">I've made my wish ✨</button>
+        <p class="wish-result" id="wishResult" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-kicker">02 / THE MEMORY LANE</div>
+      <h2>Some moments deserve<br><em>to stay forever.</em></h2>
+      <p class="section-copy">Different games, different worlds, same people making the best memories. Here's a little collection of ours.</p>
+      <div class="gallery" id="gallery"></div>
+      <p class="gallery-note">Tap any photo to see it closer <span>↗</span></p>
+    </section>
+
+    <section class="letter-section section">
+      <div class="section-kicker">03 / A NOTE FOR YOU</div>
+      <div class="letter-card">
+        <div class="letter-top"><span>✦ A LITTLE LETTER</span><span>FOR JAY, ALWAYS</span></div>
+        <div class="letter-mark">“</div>
+        <h2>To Jay,</h2>
+        <p>Life is a lot more fun with a brother like you around. From random game sessions and silly moments to all the adventures we haven't had yet, I'm grateful for every memory.</p>
+        <p>Thanks for being someone I can laugh with, play with and count on. I hope this new chapter brings you happiness, success, good health and everything you've been wishing for.</p>
+        <p>Keep being you, keep shining, and never stop chasing the things that make you happy. No matter how many levels we unlock, there's always another adventure waiting for us.</p>
+        <div class="letter-sign">With lots of love, <strong>your little brother, Mello</strong> ♡</div>
+      </div>
+    </section>
+
+    <section class="finale section" id="finale">
+      <div class="final-stars">✦　·　✧　　·　✦</div>
+      <div class="section-kicker">04 / YOUR NEXT CHAPTER</div>
+      <h2>Keep being<br><em>legendary, Jay.</em></h2>
+      <p>May your days be full of wins, your inventory full of good memories, and your life full of reasons to smile.</p>
+      <div class="final-wish">HAPPY BIRTHDAY, JAY! <span>🎂</span></div>
+      <div class="signature">from your little brother <b>Mello</b> <span>♡</span></div>
+      <button class="replay-btn" id="replayBtn">Celebrate again ↗</button>
+    </section>
+  </main>
+
+  <footer>MADE WITH LOVE & A LOT OF MEMORIES <span>✦</span> MELLO × JAY</footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous photo">‹</button>
+    <img id="lightboxImage" src="" alt="Expanded memory">
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next photo">›</button>
+    <p id="lightboxCaption"></p>
+  </div>
+  <div class="confetti-layer" id="confettiLayer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
